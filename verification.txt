@@ -1,0 +1,12 @@
+Independent NumPy verification of the original submission (not MATLAB execution)
+Original sampling rate: 44100 Hz
+Samples per channel: 641626
+Duration: 14.549342 s
+Input stopband energy fraction: 0.9940286213
+Saved output stopband energy fraction: 1.7303697e-10
+Change in normalized stopband fraction: -97.59 dB
+Recomputed vs supplied output RMSE: 1.7607942e-05
+Correlation: 0.99999999853
+Maximum sample difference: 3.0517331e-05 (about one 16-bit PCM step)
+No clean speech reference was supplied; these are not speech SNR or intelligibility metrics.
+MATLAB was unavailable in the preparation environment. MATLAB regression tests are included but not executed.
